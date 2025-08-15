@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Rahim Uddin",
+    "age": 34,
+    "gender": "Male",
+    "status": "Inactive",
+    "experiences": "5 years in vegetable gardening",
+    "image": "https://i.postimg.cc/Vkr7Nrsc/images1.jpg",
+    "totalSharedTips": 12
+  },
+  {
+    "name": "Shamima Akter",
+    "age": 28,
+    "gender": "Female",
+    "status": "Active",
+    "experiences": "Specialist in rooftop gardening",
+    "image": "https://i.postimg.cc/qv3LTPQJ/image9.jpg",
+    "totalSharedTips": 8
+  },
+  {
+    "name": "Abdul Karim",
+    "age": 42,
+    "gender": "Male",
+    "status": "Inactive",
+    "experiences": "Expert in hydroponics system",
+    "image": "https://i.postimg.cc/mZnCgdPt/image1.webp",
+    "totalSharedTips": 15
+  },
+  {
+    "name": "Mitu Sultana",
+    "age": 31,
+    "gender": "Female",
+    "status": "Active",
+    "experiences": "Fruit tree plantation expert",
+    "image": "https://i.postimg.cc/k4zQzw86/image14.jpg",
+    "totalSharedTips": 9
+  },
+  {
+    "name": "Sazzad Hossain",
+    "age": 37,
+    "gender": "Male",
+    "status": "Active",
+    "experiences": "Balcony garden and flower plants",
+    "image": "https://i.postimg.cc/RZdc4vKz/image3.jpg",
+    "totalSharedTips": 11
+  },
+  {
+    "name": "Nasrin Jahan",
+    "age": 29,
+    "gender": "Female",
+    "status": "Active",
+    "experiences": "Indoor plants and cactus care",
+    "image": "https://i.postimg.cc/xd7N18dB/images-1.jpg",
+    "totalSharedTips": 7
+  },
+  {
+    "name": "Mehedi Hasan",
+    "age": 40,
+    "gender": "Male",
+    "status": "Inactive",
+    "experiences": "Soil preparation and composting",
+    "image": "https://i.postimg.cc/4yRKp0V5/hero-2-1024x683.jpg",
+    "totalSharedTips": 14
+  },
+  {
+    "name": "Parvin Akter",
+    "age": 35,
+    "gender": "Female",
+    "status": "Active",
+    "experiences": "Medicinal plant gardening",
+    "image": "https://i.postimg.cc/NfpM0FJb/image2.webp",
+    "totalSharedTips": 10
+  },
+  {
+    "name": "Hasan Mahmud",
+    "age": 26,
+    "gender": "Male",
+    "status": "Active",
+    "experiences": "Seed germination and nursery management",
+    "image": "https://i.postimg.cc/59p1BGB2/image10.jpg",
+    "totalSharedTips": 6
+  },
+  {
+    "name": "Farzana Sultana",
+    "age": 33,
+    "gender": "Female",
+    "status": "Inactive",
+    "experiences": "Seasonal vegetable cultivation",
+    "image": "https://i.postimg.cc/59PdYzJH/man-with-scoop-taking-care-flowers-garden-380164-255931.jpg",
+    "totalSharedTips": 13
+  },
+  {
+    "id": "tips",
+    "title": "Easy Way to Make Homemade Compost",
+    "description": "You can easily make compost from kitchen waste such as vegetable peels, fruit skins, and coffee grounds. Keep it moist regularly and lightly mix it once a week. This will enrich your garden soil and accelerate plant growth.",
+    "image": "https://i.postimg.cc/Wz8bLk1F/images34.jpg",
+    "likes": 120,
+    "views": 450
+  },
+  {
+    "id": "tips",
+    "title": "Water Saving Tips for Terrace Gardens",
+    "description": "To save water in a small terrace garden, use drip irrigation or small water pipes. Water in the morning instead of the afternoon, and use mulch to retain soil moisture. This will keep plants healthy and conserve water.",
+    "image": "https://i.postimg.cc/wBkw8xdy/image34.webp",
+    "likes": 95,
+    "views": 380
+  },
+  {
+    "id": "tips",
+    "title": "Natural Pesticides for Plants",
+    "description": "Spray a mixture of neem leaves, garlic, chili, and mild soap water to keep your plants pest-free. This natural method is safer for plants and environmentally friendly compared to chemicals. Apply 2-3 times a week.",
+    "image": "https://i.postimg.cc/VkgK2LwS/Gardening-with-pesticides.jpg",
+    "likes": 150,
+    "views": 500
+  },
+  {
+    "id": "tips",
+    "title": "Tips to Boost Fruit Tree Growth",
+    "description": "Use proper fertilizers and water regularly to boost fruit tree growth. Keep the soil light. Pruning or trimming branches concentrates energy towards the roots and increases fruit yield.",
+    "image": "https://i.postimg.cc/CKyKTY4g/imagehero.jpg",
+    "likes": 110,
+    "views": 420
+  },
+  {
+    "id": "tips",
+    "title": "Lettuce Cultivation in Hydroponics",
+    "description": "Growing lettuce in home hydroponics is very easy. Plant seeds in a nutrient-rich water solution. You can harvest small lettuce leaves in 15-20 days. Control light and temperature to ensure smooth and crisp leaves.",
+    "image": "https://i.postimg.cc/d15BSWcz/image25.webp",
+    "likes": 130,
+    "views": 460
+  },
+  {
+    "id": "tips",
+    "title": "Urban Balcony Garden Ideas",
+    "description": "Use vertical gardening, hanging pots, and compact planters to create a beautiful balcony garden in limited space. Plant flowers and vegetables together to save space and create an attractive view. Ensure regular watering and sunlight.",
+    "image": "https://i.postimg.cc/Z5LVdYDb/synthetic-lawn.jpg",
+    "likes": 140,
+    "views": 480
+  }
+]
+
+       
